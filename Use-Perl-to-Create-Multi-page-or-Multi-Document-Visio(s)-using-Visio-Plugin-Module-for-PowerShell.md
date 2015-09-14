@@ -1,4 +1,5 @@
 # Use Perl to Create Multi-page or Multi-Document Visio(s) using Visio Plugin for PowerShell
+###### Original Article found on [Gheek.net] (https://gheeknet.wordpress.com/2015/09/11/use-perl-to-create-multi-page-or-multi-document-visios-using-visio-plugin-for-powershell/)  
 I draw Visio diagram very regular but have been very motivated to create more and more dynamic diagram that only require the artistic touch to make the diagrams look the way you want. There should be no reason to waste time typing in data if you already have it in a Excel Spreadsheet, SharePoint Foundation List, or DB. I am using Excel Spreadsheets for this example but you can use whatever you want. There is additional things you would need to do to make it work obviously. To do all the drawing you can do it in VBA, PowerShell using the Visio module/plugin, or C# (I will learn this one day). I have decided to use the [Visio module/plugin for PowerShell](https://github.com/saveenr/VisioPowerShell/wiki) by Saveen Reddy because it is the quickly to learn and use for me. He is the author of a larger project call [Visio Automation] (https://github.com/saveenr/VisioAutomation/wiki).
 
 I did create my own Stencil Pack and added my Data Graphics to it. I prefer to create diagram that has simple hostnames (that are unique) so they can be linked using the external data concept in Visio and use the Excel Spreadsheet, SharePoint Foundation List, or DB options. Since I use the unique hostname as the key in the XLS I can match that to the name of the shape on the page. I can then populate the Data Graphic with all the data from the external data. I also keep a connection list in a format of C followed by any number of digits. This allows the WAN links to be linked to the external data.
@@ -63,7 +64,7 @@ _**Data Format**_
 label = "Name of Page/Document in Visio"
 DEV1,DEV2,Connector_Label,Connector_Type
 ```
-_**Real Data**_
+[_**Real Data**_] (https://github.com/lavermil/gheeknet/blob/master/perl_powershell_visio_diagram.data)
 ```text
 label = "Site A"
 ATTCLOUD,DEV1,Connector_Label,Connector_Type
@@ -77,7 +78,7 @@ Currently Connector_Label is ignored but could be used for different implementat
 
 Connector Types are: Straight, RightAngle, or Curved (this is the default)
 
-## Perl Script to Create a PowerShell Script to Dynaimcally draw Diagrams
+## [Perl Script to Create a PowerShell Script to Dynaimcally draw Diagrams] (https://github.com/lavermil/gheeknet/blob/master/perl_powershell_visio_diagram.pl)
 ```perl
 #!/usr/local/bin/perl
  
